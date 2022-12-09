@@ -1,6 +1,6 @@
 Welcome to the SunRiseSunSet wiki!
-This program was written to solve for sunrise and sunset time for stations at five airports in Nepal
-it requires two files viz. 
+This program was written to solve for sunrise and sunset time for stations at five airports in Nepal.
+It requires two files viz. 
 1) sun-rise-pac.txt -> a manually formatted dataset with month, day, hour and minute of sunrise at 20 degree latitude and 30 degree latitudes
 2) sun-set-pac.txt -> a manually formatted dataset with month, day, hour and minute of sunrise at 20 degree latitude and 30 degree latitudes
 
