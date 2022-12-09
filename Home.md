@@ -6,6 +6,8 @@ It requires two files viz.
 
 Note: The values for 20 degrees and 30 degrees are taken to interpolate the intermediate values for the latitudes of stations. (In my case, All stations inside Nepal lie inside this interval)
 
+The values for sunrise and sunset at GMT can be found at Positional Astronomy Centre. link-> http://www.packolkata.gov.in/
+
 These two files should be formatted accordingly and supplied to the program.
 
 The program then yields CSV files for each stations with filename "SunriseSunset_2023_<station name>". 
